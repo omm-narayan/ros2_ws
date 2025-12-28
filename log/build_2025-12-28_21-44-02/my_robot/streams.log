@@ -1,0 +1,33 @@
+[0.424s] Invoking command in '/home/omm/ros2_ws/src/my_robot': PYTHONPATH=/home/omm/ros2_ws/build/my_robot/prefix_override:/home/omm/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/omm/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot build --build-base /home/omm/ros2_ws/build/my_robot/build install --record /home/omm/ros2_ws/build/my_robot/install.log --single-version-externally-managed install_data
+[0.565s] running egg_info
+[0.565s] creating ../../build/my_robot/my_robot.egg-info
+[0.565s] writing ../../build/my_robot/my_robot.egg-info/PKG-INFO
+[0.565s] writing dependency_links to ../../build/my_robot/my_robot.egg-info/dependency_links.txt
+[0.565s] writing entry points to ../../build/my_robot/my_robot.egg-info/entry_points.txt
+[0.566s] writing requirements to ../../build/my_robot/my_robot.egg-info/requires.txt
+[0.566s] writing top-level names to ../../build/my_robot/my_robot.egg-info/top_level.txt
+[0.566s] writing manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[0.567s] reading manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[0.567s] writing manifest file '../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[0.567s] running build
+[0.567s] running build_py
+[0.567s] creating /home/omm/ros2_ws/build/my_robot/build
+[0.567s] creating /home/omm/ros2_ws/build/my_robot/build/lib
+[0.567s] creating /home/omm/ros2_ws/build/my_robot/build/lib/my_robot
+[0.567s] copying my_robot/__init__.py -> /home/omm/ros2_ws/build/my_robot/build/lib/my_robot
+[0.567s] running install
+[0.567s] running install_lib
+[0.568s] creating /home/omm/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot
+[0.568s] copying /home/omm/ros2_ws/build/my_robot/build/lib/my_robot/__init__.py -> /home/omm/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot
+[0.568s] byte-compiling /home/omm/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot/__init__.py to __init__.cpython-310.pyc
+[0.568s] running install_data
+[0.568s] creating /home/omm/ros2_ws/install/my_robot/share/ament_index
+[0.568s] creating /home/omm/ros2_ws/install/my_robot/share/ament_index/resource_index
+[0.568s] creating /home/omm/ros2_ws/install/my_robot/share/ament_index/resource_index/packages
+[0.568s] copying resource/my_robot -> /home/omm/ros2_ws/install/my_robot/share/ament_index/resource_index/packages
+[0.568s] copying package.xml -> /home/omm/ros2_ws/install/my_robot/share/my_robot
+[0.568s] running install_egg_info
+[0.570s] Copying ../../build/my_robot/my_robot.egg-info to /home/omm/ros2_ws/install/my_robot/lib/python3.10/site-packages/my_robot-0.0.0-py3.10.egg-info
+[0.570s] running install_scripts
+[0.583s] writing list of installed files to '/home/omm/ros2_ws/build/my_robot/install.log'
+[0.597s] Invoked command in '/home/omm/ros2_ws/src/my_robot' returned '0': PYTHONPATH=/home/omm/ros2_ws/build/my_robot/prefix_override:/home/omm/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/omm/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot build --build-base /home/omm/ros2_ws/build/my_robot/build install --record /home/omm/ros2_ws/build/my_robot/install.log --single-version-externally-managed install_data
